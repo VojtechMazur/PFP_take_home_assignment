@@ -10,10 +10,12 @@ This project loads and visualizes anatomical and functional MRI data. It creates
 
 ## Table of contents
 
-anatomical.nii.gz - a NIFTY file containing neuroanatomical data<br>
-assignment_code.ipynb - a Jupyter notebook with the project code<br>
-autism_uniformity-test_z_FDR_0.01.nii.gz - a NIFTY file containing functional (uniformity) data<br>
-pull_request_screenshots - evidence of my pull request for the assignment
+| File | Description |
+| --- | --- |
+| anatomical.nii.gz | a NIFTY file containing neuroanatomical data |
+| assignment_code.ipynb | a Jupyter notebook with the project code |
+| autism_uniformity-test_z_FDR_0.01.nii.gz | a NIFTY file containing functional (uniformity) data |
+| pull_request_screenshots | evidence of my pull request for the assignment |
 
 ## Python and packages used
 
